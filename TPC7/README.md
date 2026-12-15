@@ -13,9 +13,9 @@ O objetivo deste TPC é desenvolver uma aplicação em Python que funciona como 
 ####  Tpc1. Listas em Compreensão:
     1) Criação de uma lista com os elementos que não são comuns a duas listas dadas.
 
-    2) Formação de uma lista com palavras de um texto que possuam mais do que 3 letras.
+    2) Criação de uma lista com palavras de um texto que possuam mais do que 3 letras.
 
-    3) Geração de uma lista com o formato (índice, valor) a partir dos elementos de uma lista.
+    3) Criação de uma lista com o formato (índice, valor) a partir dos elementos de uma lista.
 
 #### Tpc2. Funções
     1) Calcula o número de vezes que uma substring não vazia ocorre numa string, sem sobreposições.
