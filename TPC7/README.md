@@ -45,4 +45,4 @@ O objetivo deste TPC é desenvolver uma aplicação em Python que funciona como 
     7) comentadoPor - Devolve a lista de posts que foram comentados por um determinado autor.
 
 ## Lista dos resultados
-Os resultados encontram-se tanto no ficheiro que se segue como nas fotografias:
+Os resultados encontram-se no ficheiro que se segue: [tpc7.ipynb](https://github.com/user-attachments/files/36393401/tpc7.ipynb)
